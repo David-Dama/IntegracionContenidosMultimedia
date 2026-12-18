@@ -1,0 +1,42 @@
+# Android Studio / IntelliJ
+.idea/
+**/.idea/
+*.iml
+
+# Gradle and Kotlin build state
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+**/build/
+**/local.properties
+
+# Native and packaged build output
+.cxx/
+**/.cxx/
+.externalNativeBuild/
+**/.externalNativeBuild/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local signing credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties
+secrets.properties
+
+# Logs, temporary files, and crash dumps
+*.log
+*.tmp
+*.hprof
+*.swp
+*.swo
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
